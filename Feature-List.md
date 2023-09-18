@@ -1,5 +1,3 @@
-# Features
-
 ## Haunts
 
 - All users can view Haunts.
