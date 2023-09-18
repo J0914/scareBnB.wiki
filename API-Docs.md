@@ -1,6 +1,6 @@
 ## Create a Haunt
 
-Deletes an existing haunt.
+Creates an existing haunt.
 
 * Require Authentication: true
 * Request
