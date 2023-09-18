@@ -10,12 +10,12 @@ Creates an existing haunt.
 
     ```json
     {
-      "name": "a haunt",
-      "guests": 4,
+      "title": "a haunt",
+      "description": "This place is so spooky. We have a minimum of 10 ghosts that regularly haunt the property.",
+      "max_guests": 4,
       "beds": 3,
       "bedrooms": 2,
       "bathrooms": 2,
-      "":
     }
     ```
 
@@ -27,13 +27,20 @@ Creates an existing haunt.
 
     ```json
     {
-      "message": "Successfully created",
-      "statusCode": 200 
+      "id": 234
+      "title": "a haunt",
+      "description": "This place is so spooky. We have a minimum of 10 ghosts that regularly haunt the property.",
+      "max_guests": 4,
+      "beds": 3,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "images": [all images uploaded for haunt here],
+      "amenities": [all amenities selected for haunt here]
     }
     ```
 
 * Error response: Couldn't create a Haunt
-  * Status Code: 404
+  * Status Code: 409
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -41,7 +48,7 @@ Creates an existing haunt.
     ```json
     {
       "message": "Haunt couldn't be created",
-      "statusCode": 404
+      "statusCode": 409
     }
     ```
 
@@ -52,8 +59,8 @@ Deletes an existing haunt.
 * Require Authentication: true
 * Require proper authorization: Haunt must belong to the current user
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: DELETE
+  * URL: /haunts/:id
   * Body: none
 
 * Successful Response
