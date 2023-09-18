@@ -27,14 +27,14 @@
 
 - All users can view a Google map showing the location of the current Haunt they are viewing.
 
-## User/Host Profiles
-
-- Logged-in users can view their profile via the drop-down menu in the top right corner.
-- Logged-in users can create, edit, and delete information in their user profile.
-
 ## AWS Upload
 
 - Logged-in users can upload images to their Haunts utilizing AWS uploads.
+
+## User/Host Profiles (possible bonus feature)
+
+- Logged-in users can view their profile via the drop-down menu in the top right corner.
+- Logged-in users can create, edit, and delete information in their user profile.
 
 ## Messaging (possible bonus feature)
 
