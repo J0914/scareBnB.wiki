@@ -7,7 +7,7 @@
 ## Bookings
 
 - Logged-in users can view a list of all their currently active bookings.
-- Logged-in users can create, edit, and delete bookings to any Haunt.
+- Logged-in users can create and delete bookings to any Haunt.
 
 ## Reviews
 
