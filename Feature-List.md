@@ -18,7 +18,7 @@
 
 - All users can search for Haunts using the search bar at the top of the page.
 
-## Google Maps in Spot page
+## Google Maps
 
 - All users can view a Google map showing the location of the current Haunt they are viewing.
 
