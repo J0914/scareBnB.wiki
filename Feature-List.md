@@ -29,11 +29,6 @@
 - Logged-in users can view a list of all their favorite Haunts.
 - Logged-in users can create and delete favorites.
 
-## Messaging
-
-- Logged-in users can view all messages that have been sent to them.
-- Logged-in users can created, edit, and delete messages to other users.
-
 ## User/Host Profiles
 
 - Logged-in users can view their profile via the drop-down menu in the top right corner.
@@ -42,3 +37,8 @@
 ## AWS Upload
 
 - Logged-in users can upload images to their Haunts utilizing AWS uploads.
+
+## Messaging (possible bonus feature)
+
+- Logged-in users can view all messages that have been sent to them.
+- Logged-in users can create, edit, and delete messages to other users.
