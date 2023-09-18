@@ -78,7 +78,7 @@ Creates a new haunt.
 
 * Require Authentication: true
 * Request
-  * Method: Post
+  * Method: POST
   * URL: /haunts
   * Body: 
 
@@ -237,6 +237,168 @@ Deletes an existing haunt.
     ```json
     {
       "message": "Haunt couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+# Bookings
+
+## View all bookings
+
+Fetches a list of the current user's bookings.
+
+* Require Authentication: true
+* Require proper authorization: Bookings must belong to the current user
+* Request
+  * Method: GET
+  * URL: /bookings/:userId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't find bookings for this user
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bookings for ${user.name} couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## View a booking
+
+Fetches a booking for the current user.
+
+* Require Authentication: true
+* Require proper authorization: Booking must belong to the current user
+* Request
+  * Method: GET
+  * URL: /bookings/:userId/:bookingId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't find this booking
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Booking couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Create a Booking
+
+Creates a new Booking.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /bookings/:userId
+  * Body: 
+
+    ```json
+    {
+      "hauntId": 345,
+      "userId": 32,
+      "first_name": "Jane",
+      "email": "janedoe@gmail.com",
+      "check_in": "09/18/2023",
+      "check_out": "09/25/2023",
+      "num_guests": 3,
+      "message": "I'm so excited to stay, please update me on any information I need before arriving."
+    }
+    ```
+
+* Successful Response
+  * Status Code: 302
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't create a Booking
+  * Status Code: 409
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Booking couldn't be created, please check your inputs",
+      "statusCode": 409
+    }
+    ```
+
+## Delete a Booking
+
+Deletes an existing Booking.
+
+* Require Authentication: true
+* Require proper authorization: Booking must belong to the current user
+* Request
+  * Method: POST
+  * URL: /bookings/:userId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't create a Booking
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Booking couldn't be found",
       "statusCode": 404
     }
     ```
