@@ -341,19 +341,26 @@ Creates a new Booking.
     ```
 
 * Successful Response
-  * Status Code: 302
+  * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "message": "Successful",
-      "statusCode": 200 
+      "id": 32432,
+      "hauntId": 345,
+      "userId": 32,
+      "first_name": "Jane",
+      "email": "janedoe@gmail.com",
+      "check_in": "09/18/2023",
+      "check_out": "09/25/2023",
+      "num_guests": 3,
+      "message": "I'm so excited to stay, please update me on any information I need before arriving."
     }
     ```
 
-* Error response: Couldn't create a Booking
+* Error response: Couldn't create Booking
   * Status Code: 409
   * Headers:
     * Content-Type: application/json
