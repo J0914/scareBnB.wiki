@@ -443,7 +443,7 @@ edits an existing Review.
 Deletes an existing Review.
 
 * Require Authentication: true
-* Require proper authorization: Booking must belong to the current user
+* Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
   * URL: /review/:reviewId
@@ -471,6 +471,118 @@ Deletes an existing Review.
     ```json
     {
       "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+# Favorites
+
+## View all favorites
+
+Fetches all existing favorites for current user.
+
+* Require Authentication: true
+* Require proper authorization: favorite must belong to the current user
+* Request
+  * Method: GET
+  * URL: /favorites/:userId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: Returns array of all haunt objects that have been favorited
+
+* Error response: Couldn't find Favorite Haunts
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Favorite Haunts couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Create a Favorite
+
+Creates a new Favorite.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /favorites/:userId
+  * Body: 
+
+    ```json
+    {
+      "userId": 32,
+      "hauntId": 3423,
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't create Favorite
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Favorite couldn't be created, please check your inputs",
+      "statusCode": 400
+    }
+    ```
+
+## Delete a Favorite
+
+Deletes an existing Favorite.
+
+* Require Authentication: true
+* Require proper authorization: Favorite must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /favorites/:favoriteId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successful",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't delete favorite
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Favorite couldn't be found",
       "statusCode": 404
     }
     ```
