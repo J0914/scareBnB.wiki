@@ -10,6 +10,7 @@ Creates an existing haunt.
 
     ```json
     {
+      "hostId": 43,
       "title": "a haunt",
       "description": "This place is so spooky. We have a minimum of 10 ghosts that regularly haunt the property.",
       "max_guests": 4,
