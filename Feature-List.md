@@ -14,6 +14,11 @@
 - All users can view reviews.
 - Logged-in users who have completed a stay at a Haunt can create, edit and delete a review on that Haunt.
 
+## Favorites
+
+- Logged-in users can view a list of all their favorite Haunts.
+- Logged-in users can create and delete favorites.
+
 ## Spots Search
 
 - All users can search for Haunts using the search bar at the top of the page.
@@ -21,11 +26,6 @@
 ## Google Maps
 
 - All users can view a Google map showing the location of the current Haunt they are viewing.
-
-## Favorites
-
-- Logged-in users can view a list of all their favorite Haunts.
-- Logged-in users can create and delete favorites.
 
 ## User/Host Profiles
 
