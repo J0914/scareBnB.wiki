@@ -19,9 +19,14 @@
 - Logged-in users can view a list of all their favorite Haunts.
 - Logged-in users can create and delete favorites.
 
+## Amenities
+
+- Logged-in users can tag their Haunt with the available amenities.
+
 ## Spots Search
 
 - All users can search for Haunts using the search bar at the top of the page.
+- All users can search for Haunts by amenities offered.
 
 ## Google Maps
 
