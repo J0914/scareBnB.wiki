@@ -1,8 +1,8 @@
-Welcome to the scareBnB wiki!
+# Welcome to the ScareBnB wiki!
 
-This app is a full-stack AirBnB clone created specifically to add to my portfolio.
+* This app is a full-stack AirBnB clone created specifically to add to my portfolio.
 
-The backend is written using Express.js and Sequelize utilizing Sqlite3 to store data.
+* The API is written using Express.js and Sequelize utilizing Sqlite3 to store data.
 
-The frontend is written using React/Redux.
+* The front end is written using React/Redux.
 
