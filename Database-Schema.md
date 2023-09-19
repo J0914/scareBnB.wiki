@@ -1,1 +1,1 @@
-coming soon
+![schema](https://dbdiagram.io/d/scareBnB-6508ea3102bd1c4a5ed0c9a4)
